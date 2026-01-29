@@ -1,0 +1,63 @@
+
+#include <iostream>
+using namespace std;
+int main()
+{   
+        // string name;
+        // cin>>name;
+        // string age;
+        // cin>>age;
+        // cout<<"Name:"+name+"\n";
+        // cout<<"Age:"+age;
+        // ---------problem5👇-----------
+        // string city;
+        // string country;
+        // cout<<"City:";
+        // cin>>city;
+        // cout<<"Country:";
+        // cin>>country;
+        // cout<<"country--"+country+"\n";
+        // cout<<"city--"+city;
+        // ---------problem6👇------------
+        // string num1;
+        // cin>>num1;
+        //  string num2;
+        // cin>>num2;
+        //  string num3;
+        // cin>>num3;
+        //  cout<<num1+" "+num2+" "+num3;
+        // ---------problem7👇-------------
+        // string course_name;
+        // string lab_number;
+        // cin>>course_name;
+        // cin>>lab_number;
+        // cout<<"Course:"+course_name+"---"+"Lab:"+lab_number;
+        // -------problem8👇--------------
+        // cout<<"===================\n";
+        // cout<<"                   \n";
+        // cout<<"  CS102 Program\n";
+        // cout<<"                   \n";
+        // cout<<"===================\n";
+        // -------problem9👇-------------
+        string full_name;
+        string student_id;
+        string major;
+        string gpa;
+        cin>>full_name;
+        cin>>student_id;
+        cin>>major;
+        cin>>gpa;
+        cout<<"*-------------------------*\n";
+        cout<<"                           \n";
+        cout<<"   STUDENT INFORMATION\n";
+        cout<<"                           \n";
+        cout<<"*-------------------------*\n";
+        cout<<"Name         :"+full_name+"\n";
+        cout<<"Studen ID    :"+student_id+"\n";
+        cout<<"Major        :"+major+"\n";
+        cout<<"GPA          :"+gpa;
+        
+        
+
+    return 0;
+}
